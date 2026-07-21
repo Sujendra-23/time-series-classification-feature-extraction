@@ -1,5 +1,12 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/ToiXNSWP)
-DSCI-552 Homework 3
-===================
+# Time Series Classification: Feature Creation & Extraction
 
-This is the template repository for DSCI-552 Homeworks. Please refer to Piazza for specific instructions on how to complete and submit your homework.
+Homework 3 for MLDS. Uses the AReM (Activity Recognition system based on Multisensor data fusion) dataset to extract time-domain features from human activity time series and build classification models, plus ISLR exercises 3.7.3, 3.7.4, and 3.7.5.
+
+## Structure
+
+- `data/`: AReM dataset.
+- `notebook/`: Completed Jupyter notebook.
+
+## Author
+
+Sujendra Giri Prasad Bharadwaj
